@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "jevmodel": {
+      "url": "https://jevmodel.org/mcp",
+      "headers": {
+        "Authorization": "Bearer ${JEVMODEL_API_KEY}"
+      }
+    }
+  }
+}
