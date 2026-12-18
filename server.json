@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "org.jevmodel/mcp",
+  "title": "JevModel Hosted Decision MCP Server (10 System One Models)",
+  "description": "Fast, calibrated System One decisions (choice, score, noul safety gates, and visual Box checks) across 10 hosted models with $0 output token billing.",
+  "version": "1.1.0",
+  "websiteUrl": "https://jevmodel.org/mcp-decision-server/",
+  "repository": {
+    "url": "https://github.com/ACs-del/jev-mcp-starter",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jevmodel.org/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <JEVMODEL_API_KEY> from https://jevmodel.org/dashboard/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

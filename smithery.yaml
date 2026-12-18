@@ -1,0 +1,23 @@
+# Smithery / Glama remote MCP manifest for JevModel
+name: jevmodel
+displayName: JevModel Decision Engine (System One)
+description: Hosted Streamable HTTP MCP server exposing calibrated choice, score, yes/no (noul) safety gates, and visual Box checks across 10 decision models (Jev 1.16 LTS, Gemini Decision 1, OpenAI GPT-6 Luna) with $0 output billing.
+homepage: https://jevmodel.org/mcp-decision-server/
+transport:
+  type: streamable-http
+  url: https://jevmodel.org/mcp
+auth:
+  type: bearer
+  env: JEVMODEL_API_KEY
+  instructions: Create a free key with 100,000 input tokens at https://jevmodel.org/dashboard/
+categories:
+  - AI Guardrails
+  - Classification & Routing
+  - Developer Tools
+tags:
+  - decision-api
+  - system-one
+  - guardrails
+  - routing
+  - jev
+  - n8n

@@ -134,3 +134,12 @@ See [`typescript/examples/support_triage.ts`](./typescript/examples/support_tria
 ## License
 
 MIT
+
+
+## No-Code Workflows (n8n, Make.com & Zapier)
+
+- **n8n Routing & MCP Guardrails Guide**: https://jevmodel.org/jev-n8n/
+- **Declarative n8n Community Node**: https://github.com/ACs-del/n8n-nodes-jevmodel
+- **Make.com, Zapier & Dify Guide**: https://jevmodel.org/jev-make-zapier/
+- **Hosted MCP Decision Server (10 Live Models)**: https://jevmodel.org/mcp-decision-server/
+- **Official Registry Manifests**: [`server.json`](server.json) · [`smithery.yaml`](smithery.yaml)
